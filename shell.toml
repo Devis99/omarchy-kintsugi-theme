@@ -1,0 +1,144 @@
+# Kintsugi shell: indigo washi, cream print ink, cornflower-blue seams and rust lacquer.
+
+[bar]
+background       = "#1c2147"
+background-alpha = 1.0
+text             = "#d6ceb1"
+active           = "#b3a678"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(b3a678) rgb(b3a678) rgb(d2764c) 45deg"
+active-border-foreground = "rgb(b3a678) rgb(b3a678) rgb(d2764c) 45deg"
+
+[controls]
+normal-color        = "#d6ceb1"
+normal-fill-alpha   = 0.04
+normal-border       = "#8a8ba6"
+normal-border-width = 1
+normal-border-alpha = 0.45
+
+hover-cursor-color        = "#e8e2c8"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#b3a678"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.85
+
+focus-color        = "#e8e2c8"
+focus-fill-alpha   = 0.12
+focus-border       = "#7b99ff"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#e8e2c8"
+selected-fill-alpha   = 0.24
+selected-border       = "#b3a678"
+selected-border-width = 1
+selected-border-alpha = 0.90
+
+pressed-color        = "#b3a678"
+pressed-fill-alpha   = 0.24
+selection-color      = "#b3a678"
+selection-fill-alpha = 0.35
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#1c2147"
+background-alpha = 1.0
+text             = "#d6ceb1"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = 2
+
+[tooltip]
+background       = "#151a3d"
+background-alpha = 0.97
+text             = "#d6ceb1"
+border           = "#8a8ba6"
+border-alpha     = 1.0
+border-width     = 1
+
+[notifications]
+background       = "#1c2147"
+background-alpha = 1.0
+text             = "#d6ceb1"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+border-width     = 2
+countdown        = "#7b99ff"
+
+[launcher]
+background                = "#151a3d"
+background-alpha          = 0.97
+text                      = "#d6ceb1"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#0f1332"
+scrim-alpha               = 0.65
+selected-background       = "#30418a"
+selected-background-alpha = 0.85
+selected-text             = "#9fb8ff"
+selected-border           = "#b3a678"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 2"
+
+[menu]
+background                = "#151a3d"
+background-alpha          = 1.0
+text                      = "#d6ceb1"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 2
+scrim                     = "#0f1332"
+scrim-alpha               = 0.65
+selected-background       = "#30418a"
+selected-background-alpha = 0.85
+selected-text             = "#9fb8ff"
+selected-border           = "#b3a678"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 2"
+
+[polkit]
+background       = "#151a3d"
+background-alpha = 1.0
+text             = "#d6ceb1"
+text-error       = "#d2764c"
+border           = "hyprland.active-border"
+border-error     = "#d2764c"
+border-alpha     = 1.0
+border-width     = 2
+scrim            = "#0f1332"
+scrim-alpha      = 0.62
+accent           = "#b3a678"
+
+[lock]
+background       = "#151a3d"
+background-alpha = 0.85
+text             = "#d6ceb1"
+placeholder      = "#8a8ba6"
+text-error       = "#d2764c"
+border           = "#8a8ba6"
+border-active    = "hyprland.active-border"
+border-error     = "#d2764c"
+border-alpha     = 1.0
+border-width     = 2
+selection        = "#30418a"
+selection-alpha  = 0.85
+
+[image-picker]
+scrim                   = "#0f1332"
+scrim-alpha             = 0.55
+text                    = "#d6ceb1"
+selected-border         = "#b3a678"
+selected-border-alpha   = 1.0
+unselected-border       = "#8a8ba6"
+unselected-border-alpha = 0.45

@@ -1,0 +1,9 @@
+# cliamp theme - Kintsugi
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#b3a678"     # antique gold: primary interactive
+bright_fg = "#e8e2c8"  # bright cream: primary text and time
+fg = "#8a8ba6"         # indigo grey: dim text
+green = "#7b99ff"      # seam blue: playing indicator, spectrum lows
+yellow = "#d4b47e"     # kintsugi gold: spectrum mids, warnings
+red = "#d2764c"        # rust lacquer: spectrum peaks, errors
