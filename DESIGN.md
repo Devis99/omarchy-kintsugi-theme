@@ -2,7 +2,7 @@
 
 ## Identity
 
-A mended tea bowl on indigo paper. Kintsugi should feel calm, handmade and a little old, like a museum print you could stare at for an hour. It must not read like the many bright blue themes (Ethereal, Ethereal Nebula, Sapphire): the ground is a deep indigo washi, the window border is antique gold, and rust appears only in small accents.
+A mended tea bowl on indigo paper. Kintsugi should feel calm, handmade and a little old, like a museum print you could stare at for an hour. It must not read like the many bright blue themes (Ethereal, Ethereal Nebula, Sapphire): the ground is a deep indigo washi, the window border is antique gold, and rust appears only in small accents. On the wallpapers the cracks are mended in glowing blue, not gold: blue seams are the theme's twist on kintsugi, and gold is kept for the frame.
 
 ## Materials and roles
 

@@ -1,10 +1,10 @@
 <h1 align="center">Kintsugi</h1>
 
-<p align="center"><b>金継ぎ · the art of golden repair</b><br>An Omarchy theme printed in indigo ink on washi paper, mended with gold.</p>
+<p align="center"><b>金継ぎ · the art of golden repair</b><br>An Omarchy theme printed in indigo ink on washi paper, mended with blue.</p>
 
 ![Kintsugi Omarchy theme preview](preview.png)
 
-A broken tea bowl, put back together with gold so the cracks become the most beautiful part. The screen works the same way: a deep indigo paper ground, soft print-ink text, antique gold for the window frame, blue seams for focus, and a touch of rust lacquer where something needs your attention.
+A broken tea bowl, put back together so the cracks become the most beautiful part. Real kintsugi fills the cracks with gold; on these prints the seams are glowing blue instead, so the repair shines out of the indigo ink. The screen works the same way: a deep indigo paper ground, soft print-ink text, antique gold for the window frame, blue seams for focus, and a touch of rust lacquer where something needs your attention.
 
 ![The Kintsugi palette as a yobitsugi tea bowl: one bowl mended from ten shards, each shard one colour of the theme, joined with gold](palette.png)
 
