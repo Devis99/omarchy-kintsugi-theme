@@ -27,7 +27,7 @@ All wallpapers are 3840x2160, made for this theme with AI (Codex image generatio
 
 <table>
   <tr>
-    <td><img src="backgrounds/01-back.png" alt="A framed print of a lakeside village under a mountain, a mended tea bowl in front, titled Kintsugi"><br><sub>01 Back</sub></td>
+    <td><img src="backgrounds/01-village.png" alt="A framed print of a lakeside village under a mountain, a mended tea bowl in front, titled Kintsugi"><br><sub>01 Village</sub></td>
     <td><img src="backgrounds/02-bowl.png" alt="A tall print of a mended tea bowl and bamboo whisk on a folded cloth"><br><sub>02 Bowl</sub></td>
   </tr>
   <tr>

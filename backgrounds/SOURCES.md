@@ -6,7 +6,7 @@ The kanji on the first wall read 金継ぎ・金繕い (kintsugi, kintsukuroi): 
 
 | File | Scene |
 | --- | --- |
-| 01-back.png | A lakeside village under a mountain, a mended tea bowl in the foreground, with blue seams running through the sky and hills |
+| 01-village.png | A lakeside village under a mountain, a mended tea bowl in the foreground, with blue seams running through the sky and hills |
 | 02-bowl.png | A tall print of a mended tea bowl and bamboo whisk on a folded cloth |
 | 03-mend.png | A broken plate laid out for mending, with brush, spatula, a dish of lacquer and a packet of blue powder |
 | 04-shards.png | A bowl coming back together from its shards |
