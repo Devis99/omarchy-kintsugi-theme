@@ -27,12 +27,12 @@ All wallpapers are 3840x2160, made for this theme with AI (Codex image generatio
 
 <table>
   <tr>
-    <td><img src="backgrounds/01-village.png" alt="A framed print of a lakeside village under a mountain, a mended tea bowl in front, titled Kintsugi"><br><sub>01 Village</sub></td>
-    <td><img src="backgrounds/02-bowl.png" alt="A tall print of a mended tea bowl and bamboo whisk on a folded cloth"><br><sub>02 Bowl</sub></td>
+    <td><img src="backgrounds/01-village.webp" alt="A framed print of a lakeside village under a mountain, a mended tea bowl in front, titled Kintsugi"><br><sub>01 Village</sub></td>
+    <td><img src="backgrounds/02-bowl.webp" alt="A tall print of a mended tea bowl and bamboo whisk on a folded cloth"><br><sub>02 Bowl</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/03-mend.png" alt="A broken plate laid out for mending with brush, lacquer and blue powder"><br><sub>03 Mend</sub></td>
-    <td><img src="backgrounds/04-shards.png" alt="A tea bowl coming back together from its shards"><br><sub>04 Shards</sub></td>
+    <td><img src="backgrounds/03-mend.webp" alt="A broken plate laid out for mending with brush, lacquer and blue powder"><br><sub>03 Mend</sub></td>
+    <td><img src="backgrounds/04-shards.webp" alt="A tea bowl coming back together from its shards"><br><sub>04 Shards</sub></td>
   </tr>
 </table>
 
