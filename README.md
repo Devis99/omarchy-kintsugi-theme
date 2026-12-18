@@ -17,13 +17,13 @@ omarchy theme install https://github.com/Devis99/omarchy-kintsugi-theme
 ## What's Included
 
 - Core Omarchy colours and a gold window border that warms into rust at one corner, with a matching bar, menu, launcher and popups.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru-blue icons.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
 - Four framed screen-print wallpapers in `backgrounds/`.
 - The palette as a Base24 scheme in `kintsugi-base24.yaml`.
 
 ## Wallpapers
 
-All wallpapers are 3840x2160, made for this theme with AI (Codex image generation) in a Japanese screen-print style and placed on indigo washi paper. Scene notes are in `backgrounds/SOURCES.md`.
+All wallpapers are 3840x2160, made for this theme with AI (Codex image generation) in a Japanese screen-print style and placed on indigo washi paper. Scene notes are in `SOURCES.md`.
 
 <table>
   <tr>
