@@ -1,5 +1,7 @@
 <h1 align="center">Kintsugi</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/kintsugi"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>金継ぎ · the art of golden repair</b><br>An Omarchy theme printed in indigo ink on washi paper, mended with blue.</p>
 
 ![Kintsugi Omarchy theme preview](preview.png)
